@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildAccelRepro", "BuildAccelRepro\BuildAccelRepro.csproj", "{97E0C98E-04F7-4CF3-B999-F492718A7CE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DirectDependency", "DirectDependency\DirectDependency.csproj", "{26B23320-9F87-4222-97EC-5B98CABAEAAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IndirectDependency", "IndirectDependency\IndirectDependency.csproj", "{E57C3259-2341-42D1-9CF3-C9DEBC6AD779}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97E0C98E-04F7-4CF3-B999-F492718A7CE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97E0C98E-04F7-4CF3-B999-F492718A7CE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97E0C98E-04F7-4CF3-B999-F492718A7CE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97E0C98E-04F7-4CF3-B999-F492718A7CE7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26B23320-9F87-4222-97EC-5B98CABAEAAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26B23320-9F87-4222-97EC-5B98CABAEAAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26B23320-9F87-4222-97EC-5B98CABAEAAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26B23320-9F87-4222-97EC-5B98CABAEAAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E57C3259-2341-42D1-9CF3-C9DEBC6AD779}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E57C3259-2341-42D1-9CF3-C9DEBC6AD779}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E57C3259-2341-42D1-9CF3-C9DEBC6AD779}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E57C3259-2341-42D1-9CF3-C9DEBC6AD779}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
